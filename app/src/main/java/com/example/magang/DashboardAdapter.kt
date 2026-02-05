@@ -22,7 +22,7 @@ class DashboardAdapter(
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): MenuViewHolder {
         val view = LayoutInflater.from(parent.context)
-            .inflate(R.layout.item_menu_dashboard, parent, false)
+            .inflate(R.layout.item_checklist, parent, false)
         return MenuViewHolder(view)
     }
 
